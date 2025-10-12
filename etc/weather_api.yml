@@ -1,0 +1,6 @@
+url: "https://api.openweathermap.org/data/3.0/onecall"
+api_key: "dummy to be overlaid with secrets via Figgy"
+icon_url: "https://openweathermap.org/img/wn/"
+icon_small: ".png"
+icon_medium: "@2x.png"
+icon_large: "@4x.png"

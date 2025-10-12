@@ -1,0 +1,11 @@
+<p style="color: green"><%= notice %></p>
+
+
+<div>
+  <%= image_tag large_icon @results[:current_icon] %>
+  <p> <strong>Current:</strong> <%= @results[:current_temp] %> </p>
+  <p> <strong>Feels Like:</strong> <%= @results[:feels_like] %> </p>
+  <p> <strong>Daily High:</strong> <%= @results[:forcast_high] %> </p>
+  <p> <strong>Daily Low:</strong>  <%= @results[:forcast_low] %> </p>
+  <p> cached: <%= @results[:cached] %> </p>
+</div>
